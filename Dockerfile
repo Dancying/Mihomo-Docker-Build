@@ -1,12 +1,18 @@
 FROM docker.io/library/alpine:latest
 
-RUN apk add --no-cache bash curl tzdata yq
-
 ENV TZ=Asia/Shanghai
 
 WORKDIR /app
 
+ARG RUN_PRE_BUILD=false
+
+COPY ./pre_build.sh /pre_build.sh
 COPY ./app /app
+
+RUN apk add --no-cache bash curl tzdata yq && \
+    [ "$RUN_PRE_BUILD" = "true" ] || exit 0; \
+    cd / && bash /pre_build.sh && \
+    rm -f /pre_build.sh
 
 VOLUME [ "/config" ]
 
