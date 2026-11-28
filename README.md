@@ -1,6 +1,23 @@
-# Mihomo-Docker-Build
-
-一个以 Alpine Linux 为基础镜像的 **“mihomo 内核 + metacubexd 面板”** 轻量化 Docker 容器构建项目。  
+<div align="center">
+    <h1>Mihomo-Docker-Build</h1>
+    <p>一个以 Alpine Linux 为基础镜像的 <strong>“mihomo 内核 + metacubexd 面板”</strong> 轻量化 Docker 镜像构建项目。</p>
+    <a href="https://github.com/Dancying/Mihomo-Docker-Build/pkgs/container/mihomo">
+        <img alt="GHCR Pulls" src="https://img.shields.io/badge/dynamic/json?url=https://ghcr-badge.elias.eu.org/api/Dancying/mihomo&query=downloadCount&label=GHCR%20Pulls&color=%23007ec6"/>
+    </a>
+    <a href="https://github.com/Dancying/Mihomo-Docker-Build/pkgs/container/mihomo">
+        <img alt="Image Size" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fghcr-badge.egpl.dev%2Fdancying%2Fmihomo%2Fsize%3Fcolor%3D%25234cc61e%26tag%3Dlatest%26label%3DImage%2BSize&search=image%20size%3A%20(%5B%5Cd.%5D%2B%20MiB)&replace=%241&flags=i&label=Image%20Size&color=%234cc61e"/>
+    </a>
+    <a href="https://github.com/Dancying/Mihomo-Docker-Build/actions/workflows/docker-build.yml">
+        <img alt="Build Status" src="https://img.shields.io/github/actions/workflow/status/Dancying/Mihomo-Docker-Build/docker-build.yml?label=Build%20Status"/>
+    </a>
+    <a href="https://github.com/Dancying/Mihomo-Docker-Build/blob/main/LICENSE">
+        <img alt="License" src="https://img.shields.io/github/license/Dancying/Mihomo-Docker-Build?label=License&color=%234cc61e"/>
+    </a>
+    <a href="https://github.com/MetaCubeX/mihomo/releases">
+        <img alt="Mihomo Version" src="https://img.shields.io/badge/dynamic/regex?url=https%3A%2F%2Fraw.githubusercontent.com%2FDancying%2FMihomo-Docker-Build%2Fmain%2Fpre_build.sh&search=MIHOMO_VERSION%3D%22(%5B0-9.%5D%2B)%22&replace=v%241&label=Mihomo&color=%23007ec6"/>
+    </a>
+</div>
+<br>  
 
 
 ## 功能特性
