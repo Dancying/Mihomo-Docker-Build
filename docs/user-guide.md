@@ -41,7 +41,7 @@ podman run -d \
 curl -I -sS --connect-timeout 5 -m 10 -L -x http://127.0.0.1:7890 https://www.google.com
 ```
 
-<img src="./images/quick-run-container.png"><br>
+<img src="./images/quick-run-container.jpg"><br>
 
 
 ## 虚拟网卡
@@ -98,8 +98,8 @@ curl -I -sS --connect-timeout 5 -m 10 -L -x http://127.0.0.1:7890 https://www.go
     curl -sS -m 5 https://www.cloudflare.com/cdn-cgi/trace
     ```
 
-<img src="./images/tun-mode-container-run.png"><br>
-<img src="./images/tun-mode-container-verify.png"><br>
+<img src="./images/tun-mode-container-run.jpg"><br>
+<img src="./images/tun-mode-container-verify.jpg"><br>
 
 
 ## 网页控制
@@ -113,5 +113,5 @@ echo "http://$(ip route get 1.1.1.1 | awk '{print $7}'):9090/ui"
 > [!TIP]  
 > 注意放行防火墙端口，需要同时放行 9090 端口和 7890 端口（容器运行命令中 -p 参数使用的端口）。  
 
-<img src="./images/web-control-login.png"><br>
+<img src="./images/web-control-login.jpg"><br>
 
