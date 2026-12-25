@@ -17,6 +17,9 @@ mkdir -p "$CONFIG_DIR"
 if [ "$WEBUI_OVERWRITE" != "false" ]; then
     rm -rf "$WEBUI_DIR"
     cp -rf "$RESOURCE_DIR/WEBUI" "$CONFIG_DIR/"
+    if [ -n "$WEBUI_DEFAULT_BACKEND_URL" ]; then
+        sed -i -E "s@(defaultBackendURL: *)[^,]*(,)?@\\1'${WEBUI_DEFAULT_BACKEND_URL//&/\\&}'\\2@" "$WEBUI_DIR/config.js"
+    fi
 fi
 
 for item in "$RESOURCE_DIR"/*; do

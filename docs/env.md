@@ -51,6 +51,13 @@ metacubexd 面板中允许手动更新面板版本，若设置 `WEBUI_OVERWRITE=
 多数情况下容器内的 metacubexd 面板版本会落后于最新版几个小版本，若不在意则不建议调整该变量。  
 
 
+## WEBUI_DEFAULT_BACKEND_URL
+
+metacubexd 面板登录界面的默认后端地址，例如 `WEBUI_DEFAULT_BACKEND_URL="http://192.168.1.10:9090"` 。  
+
+涉及文件：https://github.com/MetaCubeX/metacubexd/blob/gh-pages/config.js  
+
+
 ### MIXED_PORT
 
 混合代理端口， **建议显式声明** ，例如 `MIXED_PORT=7890` 。  
@@ -112,5 +119,4 @@ metacubexd 面板中允许手动更新面板版本，若设置 `WEBUI_OVERWRITE=
 
 指定文件替换 `config.yaml` 中对应键值，例如 `EXTRA_CONFIG_REPLACE="/config/extra.yaml"` 。  
 
-需要自定义 dns 或 tun 配置时可以使用该变量，若不熟悉 mihomo 配置规则不建议使用。  
-
+需要自定义 dns 或 tun 配置时可以使用该变量，若不熟悉 mihomo 配置规则不建议使用。
