@@ -2,7 +2,7 @@
 
 set -e
 
-MIHOMO_VERSION="1.19.35"
+MIHOMO_VERSION="1.19.36"
 
 ARCH="${1:-$(uname -m)}"
 
