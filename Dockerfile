@@ -10,8 +10,9 @@ COPY ./pre_build.sh /pre_build.sh
 COPY ./app /app
 
 RUN apk add --no-cache bash curl tzdata yq && \
-    [ "$RUN_PRE_BUILD" = "true" ] || exit 0; \
-    cd / && bash /pre_build.sh && \
+    if [ "$RUN_PRE_BUILD" = "true" ]; then \
+        cd / && bash /pre_build.sh; \
+    fi && \
     rm -f /pre_build.sh
 
 VOLUME [ "/config" ]
